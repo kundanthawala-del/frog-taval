@@ -1,0 +1,53 @@
+# Luxe Bloom - App Store Optimization (ASO) Metadata
+
+## 1. App Name (28/30 chars)
+Luxe Bloom: Premium Flowers
+
+## 2. Subtitle (27/30 chars)
+Curated Floral Preservation
+
+## 3. Short Description (72/80 chars)
+Experience the art of floral preservation. Shop premium curated bouquets.
+
+## 4. Long Description (2450/4000 chars)
+**Transform Your Moments into Everlasting Memories with Luxe Bloom.**
+
+Welcome to Luxe Bloom, the premier destination for preserved floral arrangements that capture the fleeting beauty of nature and turn it into a lasting statement for your home or a timeless gift for someone special. Our master florists hand-select every bloom, ensuring that only the most extraordinary flowers make it into our curated collections.
+
+### Why Luxe Bloom?
+
+**Masterfully Preserved**
+Our unique preservation process allows our flowers to maintain their vibrant color and soft, natural texture for months—even years—without the need for water or sunlight.
+
+**Curated Collections**
+From our signature 'Eternal Roses' to seasonal 'Wild Haven' mixes, find the perfect arrangement for every mood and occasion. Each piece is an editorial masterpiece designed for moments of profound significance.
+
+**The Luxe Standard**
+Every arrangement is housed in our signature moisture-locking vessels and arrives in a stunning blush-toned silk ribbon gift box. We don't just deliver flowers; we deliver experiences.
+
+**Seamless Tracking**
+Built with trust at its core, Luxe Bloom features real-time delivery tracking. Follow your bouquet's journey from our Andes mountain farms directly to your doorstep with our live map and time-stamped photo confirmation.
+
+### Key Features:
+* **Shop The Edit**: Browse our curated collections including 'Eternal Roses', 'Limited Editions', and 'The Floral Lifestyle'.
+* **Luxe Rewards**: Earn points with every purchase toward free seasonal wraps and exclusive gifts.
+* **Instant Confirmation**: Receive your tracking number via email as soon as your flowers are prepped for travel.
+* **Global Elegance**: Sustainable farming practices and fair-trade sourcing from the heart of the Andes.
+
+**Join the Inner Circle.**
+Download Luxe Bloom today and receive exclusive access to new arrivals, bespoke styling tips, and private sale events.
+
+*Luxe Bloom: Curating nature’s finest moments.*
+
+## 5. Keywords (98/100 chars)
+flower delivery,preserved roses,floral gift,luxury florist,bouquet shop,track delivery,dried flowers
+
+## 6. Category Suggestion
+* **Primary**: Shopping
+* **Secondary**: Lifestyle
+
+## 7. What's New (320/500 chars)
+* Welcome to the grand opening of the Luxe Bloom mobile experience!
+* **New Collections**: Explore 'Eternal Velvet Noir' and our new 'Pampas Sky' dried arrangements.
+* **Live Tracking**: Introducing 'Track Your Bloom's Journey'—real-time updates from greenhouse to doorstep.
+* **Luxe Rewards**: Start earning today!

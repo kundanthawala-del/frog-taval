@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxe Bloom | Eternal Elegance</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#4e3e44",
+                    "on-secondary-fixed": "#330f1f",
+                    "on-surface-variant": "#584046",
+                    "background": "#fff8f8",
+                    "surface-bright": "#fff8f8",
+                    "outline-variant": "#dfbec5",
+                    "on-primary-container": "#ffc0cf",
+                    "on-primary-fixed-variant": "#8f0045",
+                    "on-tertiary-fixed": "#25181e",
+                    "inverse-surface": "#3c2c30",
+                    "inverse-primary": "#ffb1c5",
+                    "on-tertiary-container": "#e2cbd3",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffd9e4",
+                    "primary-fixed": "#ffd9e1",
+                    "on-secondary-container": "#7b4c5e",
+                    "surface-dim": "#edd4d8",
+                    "on-primary-fixed": "#3f001a",
+                    "primary": "#860040",
+                    "tertiary-container": "#66555c",
+                    "surface": "#fff8f8",
+                    "outline": "#8c7076",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#ffecef",
+                    "primary-fixed-dim": "#ffb1c5",
+                    "surface-variant": "#f5dce1",
+                    "tertiary-fixed": "#f4dce4",
+                    "secondary": "#805062",
+                    "secondary-fixed-dim": "#f2b6cb",
+                    "surface-container-low": "#fff0f2",
+                    "tertiary-fixed-dim": "#d7c1c8",
+                    "surface-tint": "#b41b5c",
+                    "surface-container-highest": "#f5dce1",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#ad1457",
+                    "on-secondary-fixed-variant": "#65394b",
+                    "surface-container": "#ffe8ec",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#fbe2e6",
+                    "on-background": "#25181b",
+                    "on-surface": "#25181b",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#fec1d6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#524249"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-md-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "title-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+      }
+      .glass-nav {
+        backdrop-filter: blur(10px);
+        background-color: rgba(255, 248, 248, 0.8);
+      }
+      .hover-lift {
+        transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+      }
+      .hover-lift:hover {
+        transform: translateY(-8px);
+        box-shadow: 0px 12px 40px rgba(173, 20, 87, 0.08);
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #fff8f8;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #dfbec5;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #8c7076;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 glass-nav shadow-sm h-20">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-lg max-w-container-max mx-auto h-full">
+<!-- Brand Logo -->
+<a class="font-display-lg text-display-lg text-primary transition-transform active:scale-95" href="#">Luxe Bloom</a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center space-x-md font-body-lg text-body-lg">
+<a class="text-primary border-b-2 border-primary font-bold hover:text-primary transition-colors duration-200" href="#">Shop All</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">New Arrivals</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gift Sets</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Sale</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center space-x-sm">
+<button class="p-base active:scale-95 transition-transform text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="p-base active:scale-95 transition-transform text-on-surface-variant hover:text-primary relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+<button class="md:hidden p-base active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] md:h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A premium, editorial close-up of soft pink peonies in a crystal vase set against a minimalist creamy white background. The lighting is ethereal and high-key, casting soft shadows that emphasize the delicate textures of the petals. The mood is serene, luxurious, and clean, perfectly aligning with a sophisticated minimalist brand identity with rose and white tones." src="https://lh3.googleusercontent.com/aida/AP1WRLsKFSXHjzSP9jC1JvscH5JWJF0UYqIl5aLckbRXNBSUg6q6Y58cVjUEH-i-WF99eUO2rQ8tdxS4UgP3S3Myp8o0y-MB6rxQ9WV_UpgxlXzAlSCNYnxmQFfaZsPs9Cg6vUlNva-51e1VJFVWPTiJWVQrhWEsHjiZslUpRNWzIVemsa1wFdQsntRpFL9tk31xfvvjHPErN-Fnwnnl2xsenpSTcREphgkpfdxgzFaDO5VZh81FqWgZFMv0TZ4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full px-margin-mobile md:px-lg max-w-container-max mx-auto">
+<div class="max-w-2xl animate-fade-in-up">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-md">
+                        Curated Blooms for <br/> <span class="italic text-primary">Extraordinary</span> Moments
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg leading-relaxed">
+                        Experience the art of floral preservation. Our luxe arrangements are crafted to evoke emotion and endure through seasons of beauty.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-base">
+<button class="bg-primary-container text-on-primary hover:bg-primary px-lg py-md font-label-md text-label-md transition-all active:scale-95 shadow-sm">
+                            SHOP THE COLLECTION
+                        </button>
+<button class="border border-outline text-primary px-lg py-md font-label-md text-label-md hover:bg-surface-variant transition-all active:scale-95">
+                            OUR STORY
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Collections -->
+<section class="py-xl px-margin-mobile md:px-lg max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase">The Edit</span>
+<h2 class="font-headline-md text-headline-md mt-xs">Curated Collections</h2>
+</div>
+<a class="hidden md:flex items-center font-label-md text-label-md text-primary hover:underline transition-all" href="#">
+                    VIEW ALL CATEGORIES <span class="material-symbols-outlined ml-xs">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-auto md:h-[700px]">
+<!-- Featured Card -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container hover-lift cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An artistic high-fashion lifestyle shot of a woman holding a large, sculptural bouquet of rare dark rose-colored blooms. The setting is a minimalist, modern studio with clean lines and soft, neutral lighting. The composition is elegant and airy, emphasizing the luxury of the floral arrangement and its premium quality." src="https://lh3.googleusercontent.com/aida/AP1WRLuttMIu0vhfIPT6B9p4Zof9Z1rjA_ReeFwPbCNzt8lS7_uVcMoLw_9k1FDpodR5f3K2YFE_pjuo1EBvSydPDD-BvF9LjuTgfNnOudOzoLiw35TAIGUZiF3L3sQsaZBG1mrPNR3Fphasq-j6wNTeV61i_iM8GPlqMNCwqAGYLOghITYx0aoNJtCUZ1adh4si8dz3xaPWcoB1pP3Bx40m5iXrH70Z_coP8IBwPxeGswQn47ElxveuYsh-Ow"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<div class="absolute bottom-lg left-lg text-white">
+<h3 class="font-headline-md text-headline-md mb-xs">Eternal Roses</h3>
+<p class="font-body-md text-body-md opacity-90 max-w-xs">Preserved at peak bloom to last for over a year without maintenance.</p>
+<button class="mt-md bg-white text-primary px-md py-sm font-label-md text-label-md hover:bg-primary-container hover:text-white transition-all">SHOP NOW</button>
+</div>
+</div>
+<!-- Secondary Card 1 -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-high hover-lift cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist overhead shot of a premium ceramic vase containing a single, perfectly blooming dark rose. The background is a soft, textured pink plaster wall. The lighting is soft and directional, creating deep, elegant shadows. The aesthetic is extremely high-end, editorial, and sophisticated." src="https://lh3.googleusercontent.com/aida/AP1WRLv0S0USCU3xT8GR9VF_3VWgU_uc7xVqOXFCMxHowbpAyUbxD4cNA4Vwt_auqcS_GHmnb3H0jxUkdtCs_goI8ahH0zZ9DHK9QaD0AYW2WoCBSk1fW_x5CM9lzI9HyG7CkcK3d6SdHL05Jh0nEiab9TC2-JDs4fxN8xKmeBx9-Kr__tG0y0upvfIsSh6wPudH7FvdT7AK3Ps1a453Gk1aohtUdbgEnONCYK03EgYPtCcfeAkLQg7juYX_ydg"/>
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-primary/10 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col justify-end p-lg">
+<h3 class="font-title-lg text-title-lg text-on-background">Limited Edition</h3>
+<p class="font-label-md text-label-md text-primary mt-xs uppercase">New Season</p>
+</div>
+</div>
+<!-- Secondary Card 2 -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-low hover-lift cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of luxury gift packaging for a floral boutique. A soft pink box with a deep rose-colored silk ribbon and a minimalist gold-stamped logo. The setting is a bright, marble surface with petals scattered around. High-key lighting, soft focus background, sophisticated and gift-oriented." src="https://lh3.googleusercontent.com/aida/AP1WRLtrxGI6RJ4dH-et2o9X6WQfDB2YVXZFfzxG0wvQGSl4VbIQymPhA93HdZui6Xfpj2NEMXkabPlfnC4iuw4uSqFI6QUqjQGd9zq7paWfQ41QZn_-6dWosLw3E4IGj4f-LElRSkeLd_IzN3Ed3LDS_dt5ZHqrlybCpsi5-ovRsg_LZf8YYOrRJ3JKh1m1mRK4UpvD-MGvaVIvMqrDvRYqf56DDQobIq70lEphOQLh7QkNwxlifQ-dsM_stw"/>
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-primary/10 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col justify-end p-lg">
+<h3 class="font-title-lg text-title-lg text-on-background">Gift Sets</h3>
+<p class="font-label-md text-label-md text-primary mt-xs uppercase">Signature Bundles</p>
+</div>
+</div>
+<!-- Secondary Card 3 -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container-highest hover-lift cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide-angle editorial shot of an expansive, minimalist living space featuring large-scale floral art installations. The room is bathed in natural afternoon light coming through large windows. The vibe is serene, aspirational, and high-fashion, showcasing the brand as a lifestyle choice for the discerning customer." src="https://lh3.googleusercontent.com/aida/AP1WRLt6b8Y9A1ATrZy3NNFeRLZyusE3_r3pnXcX6LXVQChRMTwYHP4aPV_4JAwMAK_JOLuykgGDVx02SuQ2z8oKkJ8d_YpGIhg-dC5XOEU62Io9WZghMF6SOoRfysoHr59fOGu8KQrWmdsE6VVaD47aopROnw3fBqQUZLi-DiRnqJ2sz2jnG8mZ6-qdKIYexPZwMbj8EwKKIV754R4lcqQ_9epmZG8jU8hxyPUTENyZwaNWL7LXh5WME1OulZc"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute inset-0 flex items-center justify-center p-lg">
+<div class="text-center">
+<h3 class="font-display-lg-mobile text-display-lg-mobile text-white drop-shadow-md">The Floral Lifestyle</h3>
+<button class="mt-md border-2 border-white text-white px-lg py-sm font-label-md text-label-md hover:bg-white hover:text-primary transition-all">EXPLORE JOURNAL</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Social Section -->
+<section class="bg-tertiary-container/30 py-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-lg grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-background">Join the Inner Circle</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-md">Receive exclusive access to new arrivals, bespoke styling tips, and private sale events.</p>
+<form class="mt-lg flex flex-col sm:flex-row gap-xs">
+<input class="flex-grow h-14 px-md bg-white border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Your email address" type="email"/>
+<button class="h-14 bg-primary text-on-primary px-lg font-label-md text-label-md hover:bg-primary-container transition-all" type="submit">SUBSCRIBE</button>
+</form>
+</div>
+<div class="flex flex-col items-center md:items-end">
+<div class="flex space-x-md mb-md">
+<a class="w-12 h-12 flex items-center justify-center rounded-full border border-outline hover:bg-primary hover:text-on-primary transition-all text-primary" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full border border-outline hover:bg-primary hover:text-on-primary transition-all text-primary" href="#">
+<span class="material-symbols-outlined">favorite</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full border border-outline hover:bg-primary hover:text-on-primary transition-all text-primary" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant tracking-wider">FOLLOW @LUXEBLOOM</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary-container dark:bg-tertiary">
+<div class="flex flex-col md:flex-row justify-between items-center w-full py-lg px-margin-mobile md:px-lg max-w-container-max mx-auto">
+<div class="mb-lg md:mb-0">
+<a class="font-display-lg-mobile text-display-lg-mobile text-on-tertiary-container dark:text-on-tertiary" href="#">Luxe Bloom</a>
+</div>
+<nav class="flex flex-wrap justify-center gap-md mb-lg md:mb-0">
+<a class="font-label-md text-label-md text-on-tertiary-container/80 hover:text-on-tertiary transition-all" href="#">Accessibility</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 hover:text-on-tertiary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 hover:text-on-tertiary transition-all" href="#">Contact Us</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 hover:text-on-tertiary transition-all" href="#">Delivery Tracking</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 hover:text-on-tertiary transition-all" href="#">Returns</a>
+</nav>
+<div class="text-on-tertiary-container dark:text-on-tertiary opacity-90 font-label-md text-label-md">
+                © 2024 Luxe Bloom. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for scroll effects
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('shadow-sm');
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('opacity-100'); // Ensure visible
+        });
+    </script>
+</body></html>

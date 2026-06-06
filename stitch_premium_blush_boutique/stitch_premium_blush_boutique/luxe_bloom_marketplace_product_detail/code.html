@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Eternal Velvet Noir | Luxe Bloom</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#f5dce1",
+                      "on-secondary-fixed-variant": "#65394b",
+                      "surface": "#fff8f8",
+                      "on-primary-container": "#ffc0cf",
+                      "surface-dim": "#edd4d8",
+                      "on-primary-fixed-variant": "#8f0045",
+                      "secondary-fixed": "#ffd9e4",
+                      "outline": "#8c7076",
+                      "error": "#ba1a1a",
+                      "secondary-container": "#fec1d6",
+                      "outline-variant": "#dfbec5",
+                      "primary-container": "#ad1457",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#66555c",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#d7c1c8",
+                      "tertiary": "#4e3e44",
+                      "surface-container": "#ffe8ec",
+                      "on-tertiary-fixed-variant": "#524249",
+                      "on-primary-fixed": "#3f001a",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#ffecef",
+                      "primary-fixed": "#ffd9e1",
+                      "on-secondary-fixed": "#330f1f",
+                      "on-tertiary": "#ffffff",
+                      "background": "#fff8f8",
+                      "inverse-surface": "#3c2c30",
+                      "primary-fixed-dim": "#ffb1c5",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface-variant": "#584046",
+                      "on-background": "#25181b",
+                      "surface-bright": "#fff8f8",
+                      "on-tertiary-fixed": "#25181e",
+                      "on-secondary-container": "#7b4c5e",
+                      "tertiary-fixed": "#f4dce4",
+                      "surface-container-high": "#fbe2e6",
+                      "surface-container-low": "#fff0f2",
+                      "on-tertiary-container": "#e2cbd3",
+                      "inverse-primary": "#ffb1c5",
+                      "surface-container-highest": "#f5dce1",
+                      "surface-tint": "#b41b5c",
+                      "on-surface": "#25181b",
+                      "primary": "#860040",
+                      "on-error": "#ffffff",
+                      "secondary": "#805062",
+                      "secondary-fixed-dim": "#f2b6cb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "xl": "80px",
+                      "margin-mobile": "16px",
+                      "lg": "48px",
+                      "sm": "12px",
+                      "md": "24px",
+                      "xs": "4px",
+                      "container-max": "1280px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "title-lg": ["Inter"],
+                      "headline-md": ["Playfair Display"],
+                      "headline-md-mobile": ["Playfair Display"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "body-md": ["Inter"],
+                      "display-lg": ["Playfair Display"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "title-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant shadow-sm h-20 flex items-center">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter w-full">
+<div class="flex items-center gap-lg">
+<a class="font-display-lg text-display-lg text-primary tracking-tight cursor-pointer transition-transform active:scale-95" href="#">Luxe Bloom</a>
+<div class="hidden md:flex gap-md">
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Flowers</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Plants</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Gifts</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Occasions</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Subscriptions</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-4 py-2 border border-outline-variant">
+<span class="material-symbols-outlined text-on-surface-variant mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48" placeholder="Search Luxe Bloom" type="text"/>
+</div>
+<div class="flex gap-sm">
+<span class="material-symbols-outlined text-primary cursor-pointer transition-transform active:scale-95 p-2 hover:bg-surface-variant rounded-full">favorite</span>
+<span class="material-symbols-outlined text-primary cursor-pointer transition-transform active:scale-95 p-2 hover:bg-surface-variant rounded-full">shopping_cart</span>
+<span class="material-symbols-outlined text-primary cursor-pointer transition-transform active:scale-95 p-2 hover:bg-surface-variant rounded-full">person</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-xl max-w-container-max mx-auto px-gutter">
+<!-- Breadcrumbs -->
+<nav class="mb-8 flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<a class="hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="hover:text-primary" href="#">Luxury Collections</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary">Eternal Velvet Noir</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left Side: Image Gallery -->
+<div class="lg:col-span-7 flex flex-col md:flex-row-reverse gap-4">
+<div class="flex-1 aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden shadow-sm border border-outline-variant relative">
+<img alt="Eternal Velvet Noir Main View" class="w-full h-full object-cover transition-opacity duration-300" data-alt="A macro photography shot of a deep, dark velvet red rose bouquet titled Eternal Velvet Noir. The petals are so dark they appear almost black at the edges, with a rich wine-colored core. They are presented in a minimalist, matte black ceramic vase against a soft, cream-colored background with gentle side-lighting that highlights the intricate textures of the velvet petals." id="main-product-image" src="https://lh3.googleusercontent.com/aida/AP1WRLuR-A0Yhbqr7VCya4ZRmYXWUfzm3Vxb9GSHiNcCnbhBd_I69Vy75QhOdHIr3oCOy3RqaMdF_fZi6sHmH976433qIP-8TXFu-DdBtCr5LlIrfCrIYxzwEQGKbjAru02-WKzZzKlNXgz61uE9MvgTTewDs18T_aHT58u2k4SZPu3HvOz5AkVYYNERsIxHRc9le2dlfn1Xn8QGMsfu0RwNa-hOP1HNDtN_jnuv2SluxF2YnjU6H0Ug1kbyqA"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 text-label-md font-label-md rounded-full">Best Seller</div>
+</div>
+<!-- Thumbnails -->
+<div class="flex md:flex-col gap-3 overflow-x-auto md:overflow-y-auto hide-scrollbar max-h-[600px] w-full md:w-24">
+<button class="w-20 h-20 md:w-full aspect-square rounded-lg border-2 border-primary overflow-hidden shrink-0" onclick="updateImage(this)">
+<img alt="Eternal Velvet Noir Thumbnail 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLumokO_-5iF3vLl16XHPbkt-tnoZ5MDaWqSQ3KYp6TcY-6LbprPmR7nc9h4NOVh0cW48VBoJ1RUqcsmvJMbRfha2i22XgnPJMdeUhCGAGW86dKFQAvjbCUQQ4-rMd-hByWwjNE2LBQYGRCQPDw6sikk8nfGCJ1HH1KlYnjljwhj84CsYt4-IQ72_AxmZnZmsmM2yNlkOxFamBfUQwCp37vG50sRq27DCAoRfqORpDB7T-3_ZeJ2xc28xA"/>
+</button>
+<button class="w-20 h-20 md:w-full aspect-square rounded-lg border border-outline-variant overflow-hidden shrink-0 hover:border-primary transition-colors" onclick="updateImage(this)">
+<img alt="Eternal Velvet Noir Thumbnail 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsxzsdHCt2ysDv9O0XMCNj-9LSL6bCiwB2g27VkGljmfSVd6B-YoKDkQ78JAU-22wnzx-f7KdQQ0BCcbEKZEISAVcZDnqAXmyTptdB1H_xggRoRPxhnAdQRuzOIARWFoCZIGoWdi6oFPY8nhNQsswApS09SJEMupu7pGbncrZmKUdRFLAtW5fAlVo4TT6VEXsq6yxyu3YCBFrY40YoGZwMMU-OaAk1qEtwVVZQEQc_OB3lrYgSq2u3EGbI"/>
+</button>
+<button class="w-20 h-20 md:w-full aspect-square rounded-lg border border-outline-variant overflow-hidden shrink-0 hover:border-primary transition-colors" onclick="updateImage(this)">
+<img alt="Eternal Velvet Noir Thumbnail 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuuqQkF0Qn9coWy3GAKotV0KHx2bNpHgeBLXXfRuOchkpIkch4-d81LjuwVMbFiKtuAeqE83WGaYKzhFwgHIYVP-ouJ3YvPZoHwRajCsH7GpqU_dOSME_ZY96yOzL8hA9b8xkWHyZ4zFsSx6mQMNFCiPyMpyi8OgOlclavg5jVPV03Y6RRNOrjAZf7Yk9LoaFxPDV0byBXUtIHJ_HWvoekZICnZaDwr7EjLHGCKMaPDC2l-C8WlFVBaaC0"/>
+</button>
+<button class="w-20 h-20 md:w-full aspect-square rounded-lg border border-outline-variant overflow-hidden shrink-0 hover:border-primary transition-colors" onclick="updateImage(this)">
+<img alt="Eternal Velvet Noir Thumbnail 4" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLs7LwZIMgZBv7XINnnvpBs2DTNE9HwRAUUNFMuzqC53LHjfwC83eQxJNC0-Ymn4otMoWKck3E1AdZ2WYUMNZmhRfivwdNX3eia8WEktXTYUXdGhnvFcbdk6gCSKgb2s1laJSYRUSJG4uT2NS_MqDGcL8UBDLkGI0D_a0sV5EyqblWj9y7d4dApaQocOs6W907x5bZaaXCOFJLMB3HJK12D_Fz5snnkb4xicVXuwAodjhO3tbT1Y61itikY"/>
+</button>
+</div>
+</div>
+<!-- Right Side: Buy Box -->
+<div class="lg:col-span-5">
+<div class="sticky top-28 space-y-md">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">Eternal Velvet Noir</h1>
+<p class="text-on-surface-variant font-body-lg text-body-lg mb-4">A curated arrangement of Ecuadorian preserved roses in a premium midnight ceramic vessel.</p>
+<div class="flex items-center gap-2 mb-6">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">4.8 (248 reviews) | 1.2k+ sold</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant shadow-sm space-y-6">
+<div class="flex justify-between items-start">
+<div>
+<div class="flex items-baseline gap-2">
+<span class="text-display-lg font-display-lg text-primary">$189.00</span>
+<span class="text-on-surface-variant line-through text-body-md">$245.00</span>
+</div>
+<p class="text-error font-label-md text-label-md">Save 23% Today</p>
+</div>
+<div class="text-right">
+<div class="inline-flex items-center text-primary font-bold text-label-md px-2 py-1 bg-primary-fixed rounded">
+<span class="material-symbols-outlined text-[18px] mr-1">inventory_2</span>
+                                    In Stock
+                                </div>
+</div>
+</div>
+<div class="space-y-sm">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<span class="text-body-md">Arrives: <span class="font-bold text-on-surface">Friday, Oct 25</span></span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="text-body-md">Deliver to: <span class="font-bold text-on-surface underline cursor-pointer">Beverly Hills, 90210</span></span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4">
+<div class="flex-1">
+<label class="block text-label-md font-label-md mb-2">Quantity</label>
+<select class="w-full bg-surface-container border border-outline-variant rounded-lg p-3 text-body-md focus:ring-primary focus:border-primary">
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+</select>
+</div>
+<div class="flex-[2]">
+<label class="block text-label-md font-label-md mb-2">Size Preference</label>
+<div class="flex gap-2">
+<button class="flex-1 py-3 border-2 border-primary bg-primary-fixed text-on-primary-fixed font-bold rounded-lg text-label-md">Standard</button>
+<button class="flex-1 py-3 border border-outline-variant text-on-surface-variant font-bold rounded-lg text-label-md hover:bg-surface-variant">Grand</button>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-bold text-body-lg rounded-full shadow-md hover:brightness-110 active:scale-[0.98] transition-all">
+                                Add to Cart
+                            </button>
+<button class="w-full py-4 bg-secondary-container text-on-secondary-container font-bold text-body-lg rounded-full hover:brightness-95 active:scale-[0.98] transition-all">
+                                Buy Now
+                            </button>
+</div>
+<div class="pt-4 border-t border-outline-variant flex justify-between">
+<div class="text-center px-2">
+<span class="material-symbols-outlined text-primary mb-1">eco</span>
+<p class="text-[10px] font-label-md">Eco-Friendly</p>
+</div>
+<div class="text-center px-2">
+<span class="material-symbols-outlined text-primary mb-1">verified</span>
+<p class="text-[10px] font-label-md">Hand-Picked</p>
+</div>
+<div class="text-center px-2">
+<span class="material-symbols-outlined text-primary mb-1">workspace_premium</span>
+<p class="text-[10px] font-label-md">Gold Warranty</p>
+</div>
+<div class="text-center px-2">
+<span class="material-symbols-outlined text-primary mb-1">local_florist</span>
+<p class="text-[10px] font-label-md">Long-Lasting</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Grid Specifications -->
+<section class="mt-xl">
+<h2 class="font-headline-md text-headline-md mb-lg">Technical Specifications</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 bg-surface-container-high p-8 rounded-2xl border border-outline-variant flex flex-col justify-between overflow-hidden relative group">
+<div class="z-10">
+<h3 class="font-title-lg text-title-lg mb-4">Botanical Preservation</h3>
+<p class="text-body-md text-on-surface-variant max-w-md">Our proprietary Eternal™ preservation process replaces the plant's sap with a biodegradable liquid of 100% plant-origin. This allows the roses to maintain their fresh appearance, softness, and delicate texture for up to three years without water or sunlight.</p>
+</div>
+<div class="z-10 mt-8 grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface/50 backdrop-blur rounded-xl">
+<span class="block font-bold text-primary">Variety</span>
+<span class="text-label-md">Ecuadorian Velvet Red</span>
+</div>
+<div class="p-4 bg-surface/50 backdrop-blur rounded-xl">
+<span class="block font-bold text-primary">Vase Life</span>
+<span class="text-label-md">1,000+ Days Guaranteed</span>
+</div>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-[160px] opacity-10 group-hover:scale-110 transition-transform duration-500">local_florist</span>
+</div>
+<div class="bg-primary-container p-8 rounded-2xl flex flex-col items-center justify-center text-center text-on-primary-container">
+<span class="material-symbols-outlined text-[64px] mb-4">straighten</span>
+<h3 class="font-title-lg text-title-lg mb-2">Dimensions</h3>
+<p class="font-display-lg text-[40px] mb-2">12" x 12"</p>
+<p class="text-label-md opacity-80">Height x Width (Inches)</p>
+<p class="mt-6 text-sm">Perfect for Mantels, Bedside Tables, or Work Desks</p>
+</div>
+</div>
+</section>
+<!-- Comparison Table -->
+<section class="mt-xl">
+<h2 class="font-headline-md text-headline-md mb-lg">Compare Similar Items</h2>
+<div class="overflow-x-auto rounded-xl border border-outline-variant shadow-sm">
+<table class="w-full border-collapse bg-surface-container-lowest">
+<thead>
+<tr class="bg-surface-container-highest">
+<th class="p-6 text-left font-label-md border-b border-outline-variant">Feature</th>
+<th class="p-6 text-center font-label-md border-b border-outline-variant text-primary">Velvet Noir (This Item)</th>
+<th class="p-6 text-center font-label-md border-b border-outline-variant">Gilded Blush</th>
+<th class="p-6 text-center font-label-md border-b border-outline-variant">Midnight Orchid</th>
+</tr>
+</thead>
+<tbody class="text-body-md">
+<tr class="border-b border-outline-variant hover:bg-surface-variant/30 transition-colors">
+<td class="p-6 font-bold">Price</td>
+<td class="p-6 text-center">$189.00</td>
+<td class="p-6 text-center">$165.00</td>
+<td class="p-6 text-center">$210.00</td>
+</tr>
+<tr class="border-b border-outline-variant hover:bg-surface-variant/30 transition-colors">
+<td class="p-6 font-bold">Preservation</td>
+<td class="p-6 text-center">3 Years</td>
+<td class="p-6 text-center">1 Year</td>
+<td class="p-6 text-center">3 Years</td>
+</tr>
+<tr class="border-b border-outline-variant hover:bg-surface-variant/30 transition-colors">
+<td class="p-6 font-bold">Fragrance</td>
+<td class="p-6 text-center">Subtle Musk</td>
+<td class="p-6 text-center">Classic Rose</td>
+<td class="p-6 text-center">None</td>
+</tr>
+<tr class="hover:bg-surface-variant/30 transition-colors">
+<td class="p-6 font-bold">Gift Box</td>
+<td class="p-6 text-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</td>
+<td class="p-6 text-center">
+<span class="material-symbols-outlined">cancel</span>
+</td>
+<td class="p-6 text-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="mt-xl" id="reviews">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-xl">
+<!-- Review Summary -->
+<div class="lg:col-span-1">
+<h2 class="font-headline-md text-headline-md mb-6">Customer Reviews</h2>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant">
+<div class="text-center mb-8">
+<div class="text-display-lg font-display-lg text-on-surface">4.8</div>
+<div class="flex justify-center text-primary mb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+</div>
+<p class="text-label-md font-label-md text-on-surface-variant">Global Ratings: 248</p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<span class="w-12 text-label-md">5 star</span>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%]"></div>
+</div>
+<span class="w-12 text-label-md text-right">85%</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-12 text-label-md">4 star</span>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[10%]"></div>
+</div>
+<span class="w-12 text-label-md text-right">10%</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-12 text-label-md">3 star</span>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[3%]"></div>
+</div>
+<span class="w-12 text-label-md text-right">3%</span>
+</div>
+<div class="flex items-center gap-3 opacity-50">
+<span class="w-12 text-label-md">2 star</span>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[1%]"></div>
+</div>
+<span class="w-12 text-label-md text-right">1%</span>
+</div>
+<div class="flex items-center gap-3 opacity-50">
+<span class="w-12 text-label-md">1 star</span>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[1%]"></div>
+</div>
+<span class="w-12 text-label-md text-right">1%</span>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant">
+<h4 class="font-title-lg text-title-lg mb-2">Review this product</h4>
+<p class="text-body-md text-on-surface-variant mb-4">Share your thoughts with other customers</p>
+<button class="w-full py-3 border border-primary text-primary font-bold rounded-full hover:bg-primary-fixed transition-colors">Write a Review</button>
+</div>
+</div>
+</div>
+<!-- Review Feed -->
+<div class="lg:col-span-2 space-y-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-title-lg text-title-lg">Customer Gallery</h3>
+<a class="text-primary font-bold text-label-md hover:underline" href="#">View all 42 photos</a>
+</div>
+<div class="grid grid-cols-4 md:grid-cols-6 gap-3">
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant cursor-pointer hover:opacity-80">
+<img alt="User Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLunZBzaTJ5CIcixKCbHlY1swd8AWjBm4h4TGvh9tz41RP7XKW9bQFTv9uKodHWdazO4bMQ_o7kxWDjzR0qb_DDsUGUC7r9ie0BVN_3EkKwzSi89GpSzuny88c0TfvBLvbCohuI5bjGJWSNX7Y2FG8DWHsCWJviLvx6nCnnTbStgWlDSCdIw6UCRvPWPLGBIeNDxChyWaF2ydWluU4F5ZR7wwU6-seNkQe3pHqauHTNDYVq7EEqrgi19sdY"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant cursor-pointer hover:opacity-80">
+<img alt="User Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvaEKUrjXJXaEe1qM8BOQOO2sWnwp8OTBtdjo2DfsnzBFs4DxaWvSXdYOZzs5BnSYmrvKNxfVksx_mW-wruPX0DIziCmmmWlXzOr5mHs7w_xBlXkqQhtCrEjwp2d5r4eJ3prCXTUEHQiyQtxpAHJLs6r6ELRfwKRfw8aznj9lhPjKe2wE_MjMe7vpcQSREWCnvwbn4nHhQyKXOHLYubSq0j8WYVjlhYfyFUXcUMSL42wZGadeoJQkUoHNk"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant cursor-pointer hover:opacity-80">
+<img alt="User Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLs5V5294X-wI7GP3LAX8ozkgCzQEhghCAlIj_EldMtinQkRVSVI2-6S0zr-79D3u8AFLYhLB5krgBroLEEX9NHJ7f5ZTzVE6xrCbkA5KRagnZt6SF1zh3IaE_yZEgxodIaR403kL5lWVxBV-Cg_UsEkLyuzxh2NVb2if2bmB2jBvhUPj-eFFnlPS30aB2Y05ykC4f4cnvtjUvgWZqYe7ZtXpwfX5pSdfx3D-No2fIop3b8955R1Jww0DwI"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant cursor-pointer hover:opacity-80 bg-surface-variant flex items-center justify-center relative">
+<img alt="User Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLt1XcR31S7jRYpPyXkcTgjB_hBVbMvWIX3VZVkpbg23IbS0jIyuM-MQ0av-SRB15be8WzMBCliEyOnIZ4CD6Pl0LWRO3cr4JNp-tZvuz6lQns49h4yu_oP3mgLe6GS2bxlZqmixgjUdtApOW1IqYXaUZciBgtLoCMw-BVMUCJOh6thc2qRxlAXSeEqJ_m0xBM2oFMOoheXbxWcfKTAEP195TmxSzUUPlqiLJ3la_zgIrC0PP-Z1KV52Iqw"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center text-white font-bold">+38</div>
+</div>
+</div>
+<div class="space-y-xl mt-8">
+<!-- Review 1 -->
+<div class="pb-xl border-b border-outline-variant">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-bold">JD</div>
+<div>
+<p class="font-bold">Julianne D.</p>
+<p class="text-sm text-on-surface-variant">Verified Purchase • 2 weeks ago</p>
+</div>
+</div>
+<div class="flex text-primary mb-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-bold text-lg mb-2">Absolutely Stunning Anniversary Gift</h4>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                                I was skeptical about "preserved" flowers, but these are breathtaking. The color is so deep and luxurious, they truly look like expensive velvet. They arrived in a very secure, premium gift box. My husband was so impressed with the quality. Highly recommend for anyone looking for a long-lasting floral arrangement.
+                            </p>
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-2 px-4 py-2 border border-outline-variant rounded-full text-label-md hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+                                    Helpful (42)
+                                </button>
+<button class="text-label-md font-bold text-on-surface-variant hover:text-primary transition-colors">Report abuse</button>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="pb-xl border-b border-outline-variant">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold">MK</div>
+<div>
+<p class="font-bold">Marcus K.</p>
+<p class="text-sm text-on-surface-variant">Verified Purchase • 1 month ago</p>
+</div>
+</div>
+<div class="flex text-primary mb-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<h4 class="font-bold text-lg mb-2">Dark and Elegant</h4>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                                Bought this for my home office and it adds such a sophisticated touch. The Noir color is exactly as pictured. The only reason it's 4 stars and not 5 is that the scent is very faint, but I suppose that's expected with preserved flowers. Overall, a great buy.
+                            </p>
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-2 px-4 py-2 border border-outline-variant rounded-full text-label-md hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+                                    Helpful (18)
+                                </button>
+<button class="text-label-md font-bold text-on-surface-variant hover:text-primary transition-colors">Report abuse</button>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-surface-container-highest font-bold text-on-surface rounded-xl hover:bg-surface-variant transition-colors">Load More Reviews</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-container pt-xl pb-md">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-lg mb-xl">
+<div class="col-span-2 md:col-span-1">
+<h3 class="font-display-lg text-display-lg text-primary mb-6">Luxe Bloom</h3>
+<p class="text-body-md text-on-surface-variant pr-8">Redefining elegance through the science of floral preservation. Luxury that lasts.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-on-surface uppercase tracking-widest text-xs">Shop</h4>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Corporate Gifting</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Flower Care Guide</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-on-surface uppercase tracking-widest text-xs">Support</h4>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Shipping Info</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Returns &amp; Exchanges</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Contact Support</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-on-surface uppercase tracking-widest text-xs">Legal</h4>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant font-body-md text-body-md">© 2024 Luxe Bloom Floral Marketplace. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">brand_awareness</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">public</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">hub</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function updateImage(thumbnail) {
+            const mainImg = document.getElementById('main-product-image');
+            const thumbImg = thumbnail.querySelector('img');
+            
+            // Update main image source
+            mainImg.style.opacity = '0';
+            setTimeout(() => {
+                mainImg.src = thumbImg.src.replace('w=100', 'w=1000');
+                mainImg.style.opacity = '1';
+            }, 300);
+
+            // Update thumbnail styling
+            document.querySelectorAll('button.border-2.border-primary').forEach(btn => {
+                btn.classList.remove('border-2', 'border-primary');
+                btn.classList.add('border', 'border-outline-variant');
+            });
+            thumbnail.classList.remove('border', 'border-outline-variant');
+            thumbnail.classList.add('border-2', 'border-primary');
+        }
+
+        // Simple scroll reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(section);
+        });
+    </script>
+</body></html>

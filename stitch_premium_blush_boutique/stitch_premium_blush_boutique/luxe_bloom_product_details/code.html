@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#4e3e44",
+                    "on-secondary-fixed": "#330f1f",
+                    "on-surface-variant": "#584046",
+                    "background": "#fff8f8",
+                    "surface-bright": "#fff8f8",
+                    "outline-variant": "#dfbec5",
+                    "on-primary-container": "#ffc0cf",
+                    "on-primary-fixed-variant": "#8f0045",
+                    "on-tertiary-fixed": "#25181e",
+                    "inverse-surface": "#3c2c30",
+                    "inverse-primary": "#ffb1c5",
+                    "on-tertiary-container": "#e2cbd3",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffd9e4",
+                    "primary-fixed": "#ffd9e1",
+                    "on-secondary-container": "#7b4c5e",
+                    "surface-dim": "#edd4d8",
+                    "on-primary-fixed": "#3f001a",
+                    "primary": "#860040",
+                    "tertiary-container": "#66555c",
+                    "surface": "#fff8f8",
+                    "outline": "#8c7076",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#ffecef",
+                    "primary-fixed-dim": "#ffb1c5",
+                    "surface-variant": "#f5dce1",
+                    "tertiary-fixed": "#f4dce4",
+                    "secondary": "#805062",
+                    "secondary-fixed-dim": "#f2b6cb",
+                    "surface-container-low": "#fff0f2",
+                    "tertiary-fixed-dim": "#d7c1c8",
+                    "surface-tint": "#b41b5c",
+                    "surface-container-highest": "#f5dce1",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#ad1457",
+                    "on-secondary-fixed-variant": "#65394b",
+                    "surface-container": "#ffe8ec",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#fbe2e6",
+                    "on-background": "#25181b",
+                    "on-surface": "#25181b",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#fec1d6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#524249"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-md-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "title-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container">
+<!-- Top Navigation Shell -->
+<header class="bg-surface dark:bg-surface shadow-sm sticky top-0 z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-lg max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-base">
+<span class="font-display-lg text-display-lg text-primary dark:text-primary-fixed-dim">Luxe Bloom</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-body-lg text-body-lg text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold hover:text-primary transition-colors duration-200" href="#">Shop All</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">New Arrivals</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gift Sets</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Sale</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="active:scale-95 transition-transform text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="active:scale-95 transition-transform text-on-surface-variant relative">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute -top-1 -right-1 w-4 h-4 bg-primary text-white text-[10px] rounded-full flex items-center justify-center">1</span>
+</button>
+<button class="md:hidden active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-lg py-lg">
+<!-- Product Hero Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg lg:gap-xl">
+<!-- Bento-style Image Gallery -->
+<div class="md:col-span-7 grid grid-cols-2 gap-md h-fit">
+<div class="col-span-2 group overflow-hidden bg-surface-container-low rounded-lg transition-all duration-500 hover:shadow-lg">
+<img alt="Velvet Rose Bouquet" class="w-full aspect-square md:aspect-[4/5] object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A macro photograph of a premium bouquet featuring deep crimson roses and exotic white lilies arranged in a sleek ceramic vase. The lighting is soft and directional, casting delicate shadows on the velvety petals and highlighting the morning dew droplets. The background is a minimalist cream wall, maintaining a high-end, editorial boutique aesthetic with a warm, romantic mood." src="https://lh3.googleusercontent.com/aida/AP1WRLtV_R-VmBIC4g5f1lXEMuPZcUf9FoPFuwyjNt5ZnYIbDM_NXKipm_rU-M8flLixdLmhmJG-1c5i_eNshq5pYi21jb3ZnYr8B2NuYIXDfbPaMnsu482YgxxuZ9fBKNsC9U8qHLbW5Wl0l436aN4huC9TCyMAEv4GDYnH9o_iT82jgz2LKJQOzN7pJOlGWr0cBOxu-JssA3f-KbHUgJXnTE55QwPeH9c_AbCVDu5aRiC9vegTYwB5d0FLQCU"/>
+</div>
+<div class="group overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Close up detail" class="w-full aspect-square object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="A close-up studio shot of a single deep rose bloom against a soft pink backdrop, emphasizing the intricate texture of the petals and the rich gradient of its color. The style is minimalist and elegant, using high-contrast lighting to create a sense of depth and luxury. The image feels airy and sophisticated, fitting a premium floral brand identity." src="https://lh3.googleusercontent.com/aida/AP1WRLsPN8T9t829rlKv4RqanwKcIlSXYZp0sNZiB3GmB_sDU8augvcFd0f620rFE8MkNryN0yV0o9LF68vu8YUnAtZNKwv7GWn8BIRZxMoIkO6n7mFN6UaLm3pshfcFJPVlnoG4zrK6V_Dn-k9LzF_sTlBaB6IS21tLLwZTOgsIe0UDmcw8wArn4Nzy2PcXYuXgZiQeHVjRaxpxFaRoqnE-oXozy57zD6yFWRSWbuagwStwqji-EwAEecqo4Gk"/>
+</div>
+<div class="group overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Lifestyle display" class="w-full aspect-square object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="A lifestyle photography shot of a luxury floral arrangement placed on a mid-century modern marble coffee table in a sun-drenched living room. The room features high ceilings, wide floorboards, and soft linen curtains. The atmosphere is serene and peaceful, emphasizing inclusivity and quality living. The lighting is bright and natural, reinforcing a light-mode editorial feel." src="https://lh3.googleusercontent.com/aida/AP1WRLvcxe38LgFIcLRUV93cVrM7gQgKnhxih4wT0e3sovbpC3pWUcdB9AosGmBibwtzxo7fsrIeV4O3QzEpGvtFwMZEmL4uMXAQrvEMutOA20YvV-RDT2OOjalOH2x6TM1h1iyACfCHC5hHmjUsS5_JIVkhWCt_fpqABdhJGnBKyC0TBqt3rH3qZPNJtIY2eUYRpbXH8NqR0yx1XJbbilxvrTE5e9rd8ux9gfLTQTOEAWhUThT9yWo3EBlSG1o"/>
+</div>
+</div>
+<!-- Product Details Sidebar -->
+<div class="md:col-span-5 flex flex-col gap-md sticky top-28 h-fit">
+<div class="border-b border-outline-variant pb-md">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-xs block">Premium Collection</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-xs">Eternal Velvet Noir</h1>
+<p class="font-title-lg text-title-lg text-on-surface-variant">$185.00</p>
+</div>
+<div class="flex flex-col gap-sm">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+                        Hand-selected by our master florists, the Eternal Velvet Noir is an arrangement that commands presence. Featuring rare 'Black Baccara' roses paired with delicate 'Snowdrift' orchids, this piece is an editorial masterpiece designed for moments of profound significance.
+                    </p>
+<div class="flex items-center gap-xs text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md font-label-md ml-xs text-on-surface-variant">(48 Reviews)</span>
+</div>
+</div>
+<!-- Size/Variant Chips -->
+<div class="flex flex-col gap-xs mt-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">SELECT ARRANGEMENT SIZE</label>
+<div class="flex flex-wrap gap-xs">
+<button class="px-md py-sm border-2 border-primary bg-secondary-container text-primary rounded-lg font-label-md transition-all active:scale-95">Classic</button>
+<button class="px-md py-sm border border-outline-variant hover:border-primary rounded-lg font-label-md transition-all active:scale-95">Grand Luxe</button>
+<button class="px-md py-sm border border-outline-variant hover:border-primary rounded-lg font-label-md transition-all active:scale-95">Imperial</button>
+</div>
+</div>
+<!-- CTA -->
+<div class="flex flex-col gap-sm mt-md">
+<button class="w-full bg-primary-container text-on-primary py-lg rounded-lg font-title-lg shadow-sm hover:shadow-md active:scale-[0.98] transition-all flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">shopping_bag</span>
+                        Add to Cart
+                    </button>
+<button class="w-full border border-primary text-primary py-lg rounded-lg font-title-lg hover:bg-surface-container transition-all active:scale-[0.98]">
+                        Gift this Selection
+                    </button>
+</div>
+<!-- Feature Icons -->
+<div class="grid grid-cols-2 gap-md mt-lg border-t border-outline-variant pt-lg">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<span class="text-label-md font-label-md">Next-Day Delivery</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<span class="text-label-md font-label-md">Sustainable Farms</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Delivery Tracking Section -->
+<section class="mt-xl bg-tertiary-container/10 rounded-xl p-lg md:p-xl flex flex-col md:flex-row gap-lg items-center relative overflow-hidden">
+<div class="relative z-10 md:w-1/2">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">Seamless Delivery Tracking</h2>
+<div class="flex flex-col gap-md">
+<div class="flex gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</div>
+<div>
+<h4 class="font-title-lg text-title-lg mb-xs">Instant Confirmation</h4>
+<p class="text-on-surface-variant font-body-md">Receive a tracking number via email as soon as your flowers are hand-picked and prepped for travel.</p>
+</div>
+</div>
+<div class="flex gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">2</div>
+<div>
+<h4 class="font-title-lg text-title-lg mb-xs">Real-Time Transit</h4>
+<p class="text-on-surface-variant font-body-md">Follow your bouquet's journey from our cold-storage transit centers directly to your doorstep via our live map.</p>
+</div>
+</div>
+<div class="flex gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold">3</div>
+<div>
+<h4 class="font-title-lg text-title-lg mb-xs">Arrival Proof</h4>
+<p class="text-on-surface-variant font-body-md">We provide a time-stamped photo confirmation once the delivery is successfully completed at your location.</p>
+</div>
+</div>
+</div>
+<div class="mt-lg">
+<button class="flex items-center gap-xs font-label-md text-label-md text-primary hover:underline uppercase tracking-widest group">
+                        Track an existing order
+                        <span class="material-symbols-outlined transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="md:w-1/2 w-full h-64 md:h-96 relative rounded-lg overflow-hidden shadow-xl">
+<img alt="Tracking Map Interface" class="w-full h-full object-cover" data-alt="A high-fidelity digital interface mockup showing a delivery tracking map. The map uses a minimalist, soft pastel color palette of pinks and greys. A stylized delivery vehicle icon moves along a path toward a destination pin. The UI elements around the map are clean, using Inter typography and rounded corners, reflecting a sophisticated, tech-forward logistics experience for a luxury brand." src="https://lh3.googleusercontent.com/aida/AP1WRLt7DZpW_YIgCJixTbTh0rgEwYMx0nlI1NuYeUdvKivEWcoQwB4EA1DCsAy4HEzr1vfsoIi2Px6sJAuvzqx6MmjloYrHKzH1gnY7rUkdvbSlkF0HcXm0GCDz7SFSISrz2g5UIRsJ4hQNDo3A26T1aZvrvmdesrvyXJOulzic79gvZP-OjOLXuxTE0xQLbtsigHANf54s-DDo9ZYXcn-y8ZG51-X0WreOYrvuvkl4wNcQJ68-WOoeg8l6Yg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</section>
+<!-- Product Description Tabs/Accordion -->
+<section class="mt-xl grid grid-cols-1 md:grid-cols-2 gap-xl">
+<div class="space-y-md">
+<h3 class="font-headline-md text-headline-md text-on-surface">The Luxe Standard</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    At Luxe Bloom, we don't just deliver flowers; we deliver experiences. Every arrangement is housed in our signature eco-friendly, moisture-locking vessel, ensuring your blooms stay vibrant for up to 14 days. Our 'Petal-Perfect' guarantee means if your flowers aren't pristine upon arrival, we will replace them immediately.
+                </p>
+<ul class="space-y-sm">
+<li class="flex gap-sm items-start">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="font-body-md text-body-md">Sourced from fair-trade farms in the Andes mountains.</span>
+</li>
+<li class="flex gap-sm items-start">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="font-body-md text-body-md">Arrives in our signature blush-toned silk ribbon gift box.</span>
+</li>
+<li class="flex gap-sm items-start">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="font-body-md text-body-md">Includes luxury care card and specialty plant food.</span>
+</li>
+</ul>
+</div>
+<div class="rounded-xl overflow-hidden shadow-sm group">
+<img alt="Packaging Detail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="A detailed, high-resolution photo showing the premium packaging of a floral delivery. A deep rose-colored cardboard box with a subtle gold foil 'Luxe Bloom' logo is being opened to reveal silk paper and a thick, satin ribbon. The setting is a clean, bright studio with soft, diffused lighting. The image communicates quality, thoughtfulness, and an ultra-premium unboxing experience." src="https://lh3.googleusercontent.com/aida/AP1WRLtTnV-uY_YvfiEKosT8kIeR2lQuHQdNtWToOAFoIY9pAoX61kVjF8C_lXhScn3ZmvWJenJ7iN_4aB7CqGLOdHfFCmYPjWweQ3WYbLq0VaYmzbSh4mL71XmC09VMwCATYoz5I0yPfNQ3gg0hnHCxKTmtV6XeWq_P6R5exSdVJDSiFR2PzAN0P3EmOw7uBv8jXRHnvpOXr6xRp83HegcUqh91DKpngwFwHP_cmprC_jxHNOYqUuq2wa8AFA"/>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-tertiary-container dark:bg-tertiary mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-center w-full py-lg px-margin-mobile md:px-lg max-w-container-max mx-auto">
+<div class="mb-lg md:mb-0">
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-tertiary-container dark:text-on-tertiary">Luxe Bloom</span>
+<p class="text-on-tertiary-container/80 font-label-md mt-xs">Curating nature's finest moments.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md md:gap-lg mb-lg md:mb-0">
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Accessibility</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Contact Us</a>
+<a class="font-label-md text-label-md underline font-bold text-on-tertiary-container dark:text-on-tertiary" href="#">Delivery Tracking</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Returns</a>
+</div>
+<div class="text-center md:text-right">
+<p class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80">© 2024 Luxe Bloom. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Micro-interaction for Sticky Header and Active States
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md', 'h-16');
+                header.classList.remove('h-20', 'shadow-sm');
+            } else {
+                header.classList.remove('shadow-md', 'h-16');
+                header.classList.add('h-20', 'shadow-sm');
+            }
+        });
+
+        // Chip selection logic
+        const chips = document.querySelectorAll('.flex.gap-xs button');
+        chips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                chips.forEach(c => {
+                    c.classList.remove('border-2', 'border-primary', 'bg-secondary-container', 'text-primary');
+                    c.classList.add('border', 'border-outline-variant');
+                });
+                chip.classList.add('border-2', 'border-primary', 'bg-secondary-container', 'text-primary');
+                chip.classList.remove('border', 'border-outline-variant');
+            });
+        });
+    </script>
+</body></html>

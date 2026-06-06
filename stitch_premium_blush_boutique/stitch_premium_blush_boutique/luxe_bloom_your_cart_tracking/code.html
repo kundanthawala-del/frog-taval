@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Cart | Luxe Bloom</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .cart-item-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-panel {
+            background: rgba(255, 248, 248, 0.8);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#4e3e44",
+                        "on-secondary-fixed": "#330f1f",
+                        "on-surface-variant": "#584046",
+                        "background": "#fff8f8",
+                        "surface-bright": "#fff8f8",
+                        "outline-variant": "#dfbec5",
+                        "on-primary-container": "#ffc0cf",
+                        "on-primary-fixed-variant": "#8f0045",
+                        "on-tertiary-fixed": "#25181e",
+                        "inverse-surface": "#3c2c30",
+                        "inverse-primary": "#ffb1c5",
+                        "on-tertiary-container": "#e2cbd3",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffd9e4",
+                        "primary-fixed": "#ffd9e1",
+                        "on-secondary-container": "#7b4c5e",
+                        "surface-dim": "#edd4d8",
+                        "on-primary-fixed": "#3f001a",
+                        "primary": "#860040",
+                        "tertiary-container": "#66555c",
+                        "surface": "#fff8f8",
+                        "outline": "#8c7076",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#ffecef",
+                        "primary-fixed-dim": "#ffb1c5",
+                        "surface-variant": "#f5dce1",
+                        "tertiary-fixed": "#f4dce4",
+                        "secondary": "#805062",
+                        "secondary-fixed-dim": "#f2b6cb",
+                        "surface-container-low": "#fff0f2",
+                        "tertiary-fixed-dim": "#d7c1c8",
+                        "surface-tint": "#b41b5c",
+                        "surface-container-highest": "#f5dce1",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#ad1457",
+                        "on-secondary-fixed-variant": "#65394b",
+                        "surface-container": "#ffe8ec",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#fbe2e6",
+                        "on-background": "#25181b",
+                        "on-surface": "#25181b",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#fec1d6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#524249"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-md-mobile": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "title-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface shadow-sm sticky top-0 z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-lg max-w-container-max mx-auto h-20">
+<h1 class="font-display-lg text-display-lg text-primary dark:text-primary-fixed-dim select-none">Luxe Bloom</h1>
+<nav class="hidden md:flex items-center space-x-md">
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shop All</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">New Arrivals</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gift Sets</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Sale</a>
+</nav>
+<div class="flex items-center space-x-sm">
+<button aria-label="Search" class="p-2 active:scale-95 transition-transform hover:text-primary">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="Shopping Cart" class="p-2 active:scale-95 transition-transform text-primary border-b-2 border-primary font-bold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+</button>
+<div class="hidden md:block w-10 h-10 rounded-full overflow-hidden border border-outline-variant">
+<img alt="User Account" class="w-full h-full object-cover" data-alt="A professional headshot of a woman with a warm, friendly expression, set against a soft-focus studio background. The lighting is bright and even, reflecting a premium and inclusive brand aesthetic. The color palette is composed of soft pinks and neutral tones, aligning with an elegant, minimalist lifestyle brand." src="https://lh3.googleusercontent.com/aida/AP1WRLstiRgAhq1d2Ey62v50ROf9-9smFRVU7rIMo-qqCZrpub7Yacg4J3KEmYlAGPnRHs6IS8C2DaMv2Xr96UKuAGa-mKW4nzk9dS1KA5J5GXcdvnq9GROYgnvrLqYNHfV5PpbkpgGUieAfeLgyVa6HP2q8415Ei74s5IJEok7MZRXMu1I75AiPKhoxZzMmWslnIs44SGTgqUfUAnsG5e0DrJLVo32QK0NVRUMpgFu989kB18UlJZBDogVIZXQ"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-container-max mx-auto w-full px-margin-mobile md:px-lg py-lg">
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Cart Items Section -->
+<div class="flex-grow">
+<div class="flex items-baseline justify-between mb-md">
+<h2 class="font-headline-md text-headline-md text-on-background">Your Bouquet Cart</h2>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">3 Items</span>
+</div>
+<div class="space-y-sm">
+<!-- Item 1 -->
+<div class="cart-item-transition group bg-surface-container-lowest p-md rounded-xl flex gap-md items-center shadow-sm hover:shadow-md border border-transparent hover:border-outline-variant">
+<div class="w-24 h-32 md:w-32 md:h-40 flex-shrink-0 bg-surface-variant rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A luxurious arrangement of deep rose peonies and pale pink ranunculus in a minimal glass vase. The scene is lit with soft, diffused morning sunlight, creating a serene and elegant atmosphere. The background is a clean, white minimalist interior that emphasizes the vibrant floral colors and delicate textures." src="https://lh3.googleusercontent.com/aida/AP1WRLvQpGLux_vqzZOtOcFzn-zjvAUHDL-zKm3_5TrW-4gCOVsFlQ2yxVQs8RDTASmtxz1iCf3qxXW-demuCGePmoeXSp7T__LWc-_n4WcmjsTLnpFlKDB4F3Nx9EgMRFPEGs0f2-w37e4BOXmMR940gpDgC-hLoZ0Gwk2egWioKjAXV0EpzQ7R6l5SgwaO9ATEDtDz9-Fcw8oeez7KyVfVf7vPWOerzxFpIk3kzhDXOhbbsIW6d_AMp0RkcIE"/>
+</div>
+<div class="flex-grow flex flex-col h-full">
+<div class="flex justify-between">
+<h3 class="font-title-lg text-title-lg text-primary">Midnight Blush Peonies</h3>
+<p class="font-title-lg text-title-lg font-bold">$84.00</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-xs">Premium Collection • 12 Stems</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center border border-outline-variant rounded-full px-sm py-1 bg-surface">
+<button class="hover:text-primary active:scale-90 transition-all"><span class="material-symbols-outlined text-[20px]">remove</span></button>
+<span class="mx-md font-bold">1</span>
+<button class="hover:text-primary active:scale-90 transition-all"><span class="material-symbols-outlined text-[20px]">add</span></button>
+</div>
+<button class="text-error font-label-md flex items-center gap-xs hover:underline active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Remove</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="cart-item-transition group bg-surface-container-lowest p-md rounded-xl flex gap-md items-center shadow-sm hover:shadow-md border border-transparent hover:border-outline-variant">
+<div class="w-24 h-32 md:w-32 md:h-40 flex-shrink-0 bg-surface-variant rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A delicate bouquet of white lilies and soft pink spray roses wrapped in premium brown kraft paper with a satin ribbon. The lighting is high-key and airy, evoking a sense of purity and premium quality. The composition is artistic and asymmetric, highlighting the botanical details against a soft pastel background." src="https://lh3.googleusercontent.com/aida/AP1WRLs2kiYIjdLnA36tLOqb9pPk-O6wdnjpinaVq2RE7yLpVHTC7TnQl1Gh0wzVGB-bRBTqEuraQjFFJMXHZQZ0s8OJ8DabzeL-jPukTMUfYTgXYVioyt6xs32E5Dq2WP0DA8Y8Ey3pWk5SP7Xh8-uFQnPrGpq3SuUmrPrsHSsoOcq00NYOM3CrBYMUUIawKyUE4Vocq0B9UkzirIMmCzMdifXkR6gRvRPbj5H0vy6D2oQZ4JJAt95DmLAfm-g"/>
+</div>
+<div class="flex-grow flex flex-col h-full">
+<div class="flex justify-between">
+<h3 class="font-title-lg text-title-lg text-primary">Velvet Morning Lily</h3>
+<p class="font-title-lg text-title-lg font-bold">$62.00</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-xs">Hand-Tied Bouquet • Medium</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center border border-outline-variant rounded-full px-sm py-1 bg-surface">
+<button class="hover:text-primary active:scale-90 transition-all"><span class="material-symbols-outlined text-[20px]">remove</span></button>
+<span class="mx-md font-bold">1</span>
+<button class="hover:text-primary active:scale-90 transition-all"><span class="material-symbols-outlined text-[20px]">add</span></button>
+</div>
+<button class="text-error font-label-md flex items-center gap-xs hover:underline active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Remove</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="cart-item-transition group bg-surface-container-lowest p-md rounded-xl flex gap-md items-center shadow-sm hover:shadow-md border border-transparent hover:border-outline-variant">
+<div class="w-24 h-32 md:w-32 md:h-40 flex-shrink-0 bg-surface-variant rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A vibrant mix of wildflowers including yellow daisies and purple lavender, arranged in a rustic yet sophisticated ceramic pitcher. The lighting is warm and golden, suggesting a late afternoon sun. The aesthetic is cozy and inclusive, capturing a sense of natural beauty and curated craftsmanship." src="https://lh3.googleusercontent.com/aida/AP1WRLuJD6RTiO9T9EXEH6alib--1h7YyEaUDifqFRqdpPp6lTcp3rwyiEVBvg0ll3LVQFd8MuJXz0LB2JTtD1xVAbimPUpP4vOu-06673K69jthY8QSk9pnFe76SJZZMgstQUzYAai3yPQGkhPLnTDJdlPW6DUql0zGvQhEfHf8HBJdRZAd2bGXI3wK1Q4b9T0PMNR6RvhJNsLRlvy_ug-GT0E-xpcWdtbJEkWywPNN5tA0pL3PxmiEX2wHves"/>
+</div>
+<div class="flex-grow flex flex-col h-full">
+<div class="flex justify-between">
+<h3 class="font-title-lg text-title-lg text-primary">Wild Haven Mix</h3>
+<p class="font-title-lg text-title-lg font-bold">$45.00</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-xs">Seasonal Selection • Signature Vase</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center border border-outline-variant rounded-full px-sm py-1 bg-surface">
+<button class="hover:text-primary active:scale-90 transition-all"><span class="material-symbols-outlined text-[20px]">remove</span></button>
+<span class="mx-md font-bold">1</span>
+<button class="hover:text-primary active:scale-90 transition-all"><span class="material-symbols-outlined text-[20px]">add</span></button>
+</div>
+<button class="text-error font-label-md flex items-center gap-xs hover:underline active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Remove</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Delivery Tracking Widget -->
+<div class="mt-lg p-md bg-secondary-container rounded-xl flex flex-col md:flex-row items-center gap-md">
+<div class="flex-shrink-0 w-12 h-12 bg-primary flex items-center justify-center rounded-full text-on-primary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="text-center md:text-left">
+<h4 class="font-title-lg text-title-lg text-on-secondary-container">Track Your Bloom's Journey</h4>
+<p class="font-body-md text-on-secondary-container opacity-80">Real-time updates from greenhouse to doorstep.</p>
+</div>
+<button class="md:ml-auto bg-primary text-on-primary px-lg py-sm rounded-full font-label-md uppercase tracking-widest active:scale-95 transition-transform hover:shadow-lg">
+                        Track Delivery
+                    </button>
+</div>
+</div>
+<!-- Summary Sidebar -->
+<aside class="lg:w-96 space-y-md">
+<div class="p-md bg-surface-container-high rounded-xl border border-outline-variant/30">
+<h2 class="font-title-lg text-title-lg text-primary mb-md">Order Summary</h2>
+<div class="space-y-sm">
+<div class="flex justify-between font-body-lg text-body-lg">
+<span>Subtotal</span>
+<span>$191.00</span>
+</div>
+<div class="flex justify-between font-body-lg text-body-lg">
+<span>Shipping</span>
+<span class="text-on-surface-variant italic">Calculated at checkout</span>
+</div>
+<div class="flex justify-between font-body-lg text-body-lg">
+<span>Tax</span>
+<span>$15.28</span>
+</div>
+<hr class="border-outline-variant my-sm"/>
+<div class="flex justify-between font-headline-md text-headline-md text-on-background">
+<span>Total</span>
+<span>$206.28</span>
+</div>
+</div>
+<div class="mt-md space-y-sm">
+<button class="w-full bg-primary-container text-white py-lg rounded-xl font-headline-md text-headline-md-mobile shadow-md active:scale-[0.98] transition-all hover:bg-primary">
+                            Proceed to Checkout
+                        </button>
+<p class="text-center font-label-md text-on-surface-variant py-xs">
+                            Secure payment via Stripe &amp; PayPal
+                        </p>
+</div>
+</div>
+<!-- Loyalty/Promo Card -->
+<div class="p-md bg-tertiary-fixed rounded-xl border border-outline-variant/20 flex gap-sm">
+<span class="material-symbols-outlined text-primary">redeem</span>
+<div>
+<p class="font-label-md text-on-tertiary-fixed font-bold uppercase">Luxe Rewards</p>
+<p class="font-body-md text-on-tertiary-fixed-variant">You're 40 points away from a free seasonal wrap!</p>
+</div>
+</div>
+<!-- Support/Assistance -->
+<div class="text-center">
+<p class="font-body-md text-on-surface-variant">Need help with your order?</p>
+<a class="text-primary font-bold hover:underline" href="#">Contact Floral Concierge</a>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary-container dark:bg-tertiary mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-center w-full py-lg px-margin-mobile md:px-lg max-w-container-max mx-auto">
+<div class="mb-md md:mb-0">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-tertiary-container dark:text-on-tertiary mb-xs">Luxe Bloom</h2>
+<p class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80">© 2024 Luxe Bloom. All rights reserved.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-md">
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Accessibility</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Contact Us</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Delivery Tracking</a>
+<a class="font-label-md text-label-md text-on-tertiary-container/80 dark:text-on-tertiary/80 hover:text-on-tertiary transition-all" href="#">Returns</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Simple Micro-interaction for quantity buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const ripples = document.createElement('span');
+                ripples.classList.add('ripple');
+                button.appendChild(ripples);
+                setTimeout(() => { ripples.remove(); }, 600);
+            });
+        });
+
+        // Mock interaction for removal with a fade out
+        const removeButtons = document.querySelectorAll('.text-error');
+        removeButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const item = this.closest('.cart-item-transition');
+                item.style.opacity = '0';
+                item.style.transform = 'translateX(20px)';
+                setTimeout(() => {
+                    item.remove();
+                    // In a real app, recalculate totals here
+                }, 300);
+            });
+        });
+    </script>
+</body></html>

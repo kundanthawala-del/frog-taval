@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Collections | Luxe Bloom</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#b41b5c",
+                    "surface": "#fff8f8",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#fff0f2",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#ffd9e1",
+                    "on-surface-variant": "#584046",
+                    "on-surface": "#25181b",
+                    "outline": "#8c7076",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#ffe8ec",
+                    "on-primary-fixed": "#3f001a",
+                    "surface-variant": "#f5dce1",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#ffc0cf",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ffd9e4",
+                    "outline-variant": "#dfbec5",
+                    "on-secondary-container": "#7b4c5e",
+                    "inverse-on-surface": "#ffecef",
+                    "on-surface": "#25181b",
+                    "on-tertiary-container": "#e2cbd3",
+                    "surface-container-high": "#fbe2e6",
+                    "tertiary-fixed-dim": "#d7c1c8",
+                    "background": "#fff8f8",
+                    "on-secondary-fixed-variant": "#65394b",
+                    "primary-fixed-dim": "#ffb1c5",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#edd4d8",
+                    "secondary": "#805062",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fff8f8",
+                    "primary-container": "#ad1457",
+                    "on-secondary-fixed": "#330f1f",
+                    "on-primary-fixed-variant": "#8f0045",
+                    "tertiary-fixed": "#f4dce4",
+                    "tertiary": "#4e3e44",
+                    "secondary-container": "#fec1d6",
+                    "on-background": "#25181b",
+                    "on-tertiary-fixed-variant": "#524249",
+                    "inverse-primary": "#ffb1c5",
+                    "inverse-surface": "#3c2c30",
+                    "tertiary-container": "#66555c",
+                    "primary": "#860040",
+                    "secondary-fixed-dim": "#f2b6cb",
+                    "on-tertiary-fixed": "#25181e",
+                    "surface-container-highest": "#f5dce1",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "sm": "12px",
+                    "base": "8px",
+                    "lg": "48px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "title-lg": ["Inter"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        
+        body {
+            background-color: #fff8f8;
+            color: #25181b;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .category-card:hover .category-overlay {
+            background-color: rgba(252, 228, 236, 0.4);
+        }
+
+        .category-card:hover img {
+            scale: 1.05;
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 glass-nav shadow-[0px_4px_20px_rgba(173,20,87,0.05)]">
+<div class="flex justify-between items-center px-lg py-base max-w-container-max mx-auto h-20">
+<!-- Brand Logo -->
+<div class="flex-shrink-0">
+<a class="font-display-lg text-display-lg text-primary dark:text-inverse-primary tracking-tight" href="#">Luxe Bloom</a>
+</div>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center space-x-gutter">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Shop All</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">New Arrivals</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Gift Sets</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sale</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center space-x-md">
+<button class="text-on-surface-variant hover:text-primary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[24px]" data-icon="account_circle">account_circle</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all active:scale-95 relative">
+<span class="material-symbols-outlined text-[24px]" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-lg">
+<!-- Page Header -->
+<div class="mb-xl text-center md:text-left">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-base">Our Floral Collections</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Discover hand-curated arrangements designed to bring timeless elegance and natural beauty into every space.</p>
+</div>
+<!-- Collections Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Eternal Roses (Featured Large) -->
+<div class="md:col-span-8 group category-card relative overflow-hidden h-[500px] bg-surface-container rounded-xl transition-all duration-700">
+<img alt="Eternal Roses" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" data-alt="A luxurious close-up of deep crimson preserved roses arranged perfectly in a velvet box. The lighting is soft and dramatic, highlighting the delicate textures of the petals. The background is a minimalist, high-end interior with soft pink and cream tones, evoking a sense of eternal romance and sophisticated floral artistry." src="https://lh3.googleusercontent.com/aida/AP1WRLudDXb6ZTvT0_ORddOR8aAzzRoVGH9Acw7SoiUyV_ztxzqkaYFjz2kYxcduCgNJkoEn4OUuVYTxfyfalHtbR7B6nEBvBdCCqE4hGj4gJwnYyrHENZsFm3DM43at41MN8T3xpwANYX6sQus7UvV0idKSonzrQQZAZvbAa9yblxv0VC7W_RlETF4b_ZHHfMa3jAbBev9SPV3kRy0JX25fTjNC1Xi1Ot27mIWYBBCEPtml3nXDY0c7x4Ffxg"/>
+<div class="absolute inset-0 bg-black/20 category-overlay transition-colors duration-500"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full flex flex-col items-start text-white">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] mb-xs opacity-90">Preserved Beauty</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-md">Eternal Roses</h2>
+<a class="inline-flex items-center px-8 py-4 bg-primary text-white font-label-md text-label-md hover:bg-primary-container transition-all active:scale-95" href="#">
+                            Shop the Collection
+                            <span class="material-symbols-outlined ml-base" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Dried Flowers -->
+<div class="md:col-span-4 group category-card relative overflow-hidden h-[500px] bg-surface-container rounded-xl transition-all duration-700">
+<img alt="Dried Flowers" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" data-alt="A bohemian-chic arrangement of dried wildflowers, pampas grass, and muted eucalyptus leaves in a ceramic matte vase. The scene is bathed in warm, natural afternoon sunlight, creating a serene and rustic atmosphere. The color palette consists of soft beiges, dusty pinks, and earthy browns, fitting a modern minimalist aesthetic." src="https://lh3.googleusercontent.com/aida/AP1WRLuWNk6rCTf35YjUZ9jOJwFv3tGyEa2Z_TmFaknF1suYJTUvqnIV1_IVXl9UQdnz5TvKfP7dGm4zBz89IMMK128gf2UK0va81fbY8PTL95k6YYtY0ASZYnnehUExr_l9wvg_B4aqALqSFKZ96QX80iaOf30-CpQQKq-SclXlb7hXgjmLL_sZ-M9IcW4WIiBMJbRvTPpMME0iv-FKrAJLC9Ur1f62myBhRiRj6pPuLQRWAprgC1xfpyBUb2w"/>
+<div class="absolute inset-0 bg-black/10 category-overlay transition-colors duration-500"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full flex flex-col items-start text-white">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] mb-xs opacity-90">Everlasting Style</span>
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md mb-md">Dried Flowers</h2>
+<a class="text-white border-b border-white pb-1 font-label-md text-label-md hover:opacity-80 transition-all" href="#">Shop the Collection</a>
+</div>
+</div>
+<!-- Seasonal Mixes -->
+<div class="md:col-span-4 group category-card relative overflow-hidden h-[450px] bg-surface-container rounded-xl transition-all duration-700">
+<img alt="Seasonal Mixes" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" data-alt="A vibrant, fresh bouquet of seasonal peonies, ranunculus, and garden roses in various shades of blush and cream. The flowers are dewy and fresh, set against a bright, airy window background. The overall feeling is one of spring renewal and joyful celebration, with high-key lighting and a soft-focus background." src="https://lh3.googleusercontent.com/aida/AP1WRLt4vs_MxdxSpx7jpwCeW_sxak2p_r1RY46goFnXfWVvMnziGyFPHMdi4IxBoN6ElDRZbkSnlqHNmqU4xwP9ImXfIIOLIyRUCns20yaZbEfczyiw2a_YMelzL4VdIGUqpXC-R9_NCDJzxeez2XFx9WHoPN9Z9u4WQiiEAuHhwdqf77rWO_1GfpnHcMi7QEO4_uo9lwOWa_iZfts3VoUQAieej8zqvcU5MCyIvzfXcD_9FNB32olFIPnx1Q"/>
+<div class="absolute inset-0 bg-black/10 category-overlay transition-colors duration-500"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full flex flex-col items-start text-white">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] mb-xs opacity-90">Fresh &amp; Vibrant</span>
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md mb-md">Seasonal Mixes</h2>
+<a class="text-white border-b border-white pb-1 font-label-md text-label-md hover:opacity-80 transition-all" href="#">Shop the Collection</a>
+</div>
+</div>
+<!-- Luxe Plants -->
+<div class="md:col-span-8 group category-card relative overflow-hidden h-[450px] bg-surface-container rounded-xl transition-all duration-700">
+<img alt="Luxe Plants" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" data-alt="An elegant indoor garden setting featuring a variety of architectural green plants like Monstera, Fiddle Leaf Fig, and sculptural orchids. The plants are housed in premium minimalist pots on a white marble floor. The lighting is diffused and professional, emphasizing the lush green textures and the clean, modern architectural environment." src="https://lh3.googleusercontent.com/aida/AP1WRLs_X0E_EhXbbowI6MRNQ5tIpoxEKU_y9ix5Qnr4v2YqrkY29WtzOM3jov7GvI3d70eXWbcKGdPZzKK334KPsL6dRQ5Edb13VHmTxLhGBBQRlCs-4E13FHyc7vRoBMCDUfdK--4tsn2fZTscj1rh-VJA8k7o8iCoIr2aIzgDUMeit17lbNO7oZCQD0Nw9wOLNdHWyhQKAj2Bnr-RSX9LLdmznFcR-Ubwc9OYM_EZY9Is9GePu8KlVCqZDA"/>
+<div class="absolute inset-0 bg-black/20 category-overlay transition-colors duration-500"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full flex flex-col items-start text-white">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] mb-xs opacity-90">Living Decor</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-md">Luxe Plants</h2>
+<a class="inline-flex items-center px-8 py-4 bg-primary text-white font-label-md text-label-md hover:bg-primary-container transition-all active:scale-95" href="#">
+                            Shop the Collection
+                            <span class="material-symbols-outlined ml-base" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Shop by Occasion Section -->
+<section class="mt-xl pt-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-lg text-center">Shop by Occasion</h2>
+<div class="flex flex-wrap justify-center gap-md">
+<button class="px-8 py-3 bg-white border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-all rounded-full font-label-md text-label-md">Birthdays</button>
+<button class="px-8 py-3 bg-white border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-all rounded-full font-label-md text-label-md">Anniversary</button>
+<button class="px-8 py-3 bg-white border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-all rounded-full font-label-md text-label-md">Sympathy</button>
+<button class="px-8 py-3 bg-white border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-all rounded-full font-label-md text-label-md">Congratulations</button>
+<button class="px-8 py-3 bg-white border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-all rounded-full font-label-md text-label-md">Just Because</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest w-full mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-lg py-xl max-w-container-max mx-auto">
+<!-- Brand Column -->
+<div class="flex flex-col space-y-md">
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary">Luxe Bloom</span>
+<p class="text-on-surface-variant font-body-md text-body-md">Redefining floral elegance for the modern lifestyle. Expertly curated, beautifully delivered.</p>
+</div>
+<!-- Navigation Column 1 -->
+<div class="flex flex-col space-y-sm">
+<h4 class="font-label-md text-label-md text-secondary uppercase tracking-wider mb-base">Shop</h4>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors underline" href="#">Order Tracking</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors underline" href="#">Shipping Policy</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors underline" href="#">Returns &amp; Exchanges</a>
+</div>
+<!-- Navigation Column 2 -->
+<div class="flex flex-col space-y-sm">
+<h4 class="font-label-md text-label-md text-secondary uppercase tracking-wider mb-base">Support</h4>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors underline" href="#">Support</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors underline" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors underline" href="#">Term of Service</a>
+</div>
+<!-- Newsletter -->
+<div class="flex flex-col space-y-md">
+<h4 class="font-label-md text-label-md text-secondary uppercase tracking-wider mb-base">Stay Inspired</h4>
+<div class="flex flex-col space-y-sm">
+<input class="bg-surface border-outline-variant focus:border-primary focus:ring-primary rounded px-md py-3 text-body-md" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-white font-label-md text-label-md py-3 transition-all hover:opacity-90 active:scale-95">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-lg py-base border-t border-outline-variant/10 text-center">
+<p class="text-on-surface-variant font-body-md text-body-md opacity-70">© 2024 Luxe Bloom Floral Co. All rights reserved.</p>
+</div>
+</footer>
+<!-- Interactive Layer: Smooth Scroll & Nav Appearance -->
+<script>
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('py-2');
+                header.classList.remove('py-base');
+            } else {
+                header.classList.add('py-base');
+                header.classList.remove('py-2');
+            }
+        });
+
+        // Simple animation on scroll for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.category-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-1000');
+            observer.observe(card);
+        });
+    </script>
+</body></html>

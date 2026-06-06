@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxe Bloom | Subscriptions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#f4dce4",
+                        "surface": "#fff8f8",
+                        "inverse-on-surface": "#ffecef",
+                        "inverse-primary": "#ffb1c5",
+                        "surface-dim": "#edd4d8",
+                        "on-secondary-container": "#7b4c5e",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffd9e4",
+                        "outline": "#8c7076",
+                        "secondary": "#805062",
+                        "surface-variant": "#f5dce1",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#ffd9e1",
+                        "on-secondary-fixed-variant": "#65394b",
+                        "on-tertiary-fixed-variant": "#524249",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#25181b",
+                        "tertiary": "#4e3e44",
+                        "on-primary-fixed": "#3f001a",
+                        "tertiary-fixed-dim": "#d7c1c8",
+                        "primary-container": "#ad1457",
+                        "surface-container-low": "#fff0f2",
+                        "tertiary-container": "#66555c",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#8f0045",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#584046",
+                        "surface-container": "#ffe8ec",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#ffb1c5",
+                        "surface-container-highest": "#f5dce1",
+                        "surface-bright": "#fff8f8",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#25181e",
+                        "on-primary-container": "#ffc0cf",
+                        "surface-tint": "#b41b5c",
+                        "surface-container-high": "#fbe2e6",
+                        "inverse-surface": "#3c2c30",
+                        "on-background": "#25181b",
+                        "on-secondary-fixed": "#330f1f",
+                        "outline-variant": "#dfbec5",
+                        "primary": "#860040",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#e2cbd3",
+                        "secondary-fixed-dim": "#f2b6cb",
+                        "background": "#fff8f8",
+                        "secondary-container": "#fec1d6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "base": "8px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .subscription-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 12px 40px rgba(173, 20, 87, 0.08);
+        }
+        .backdrop-blur-md {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-full">
+<div class="font-display-lg text-headline-md text-primary tracking-tight cursor-pointer">
+                Luxe Bloom
+            </div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Flowers</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Plants</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Gifts</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="#">Occasions</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Subscriptions</a>
+</nav>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-200" data-icon="favorite">favorite</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-200" data-icon="person">person</span>
+<div class="relative cursor-pointer group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors duration-200" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A luxurious lifestyle photograph featuring a high-end interior setting with a large, artistic floral arrangement on a minimalist marble table. Soft morning light streams through sheer curtains, illuminating the vibrant pink and deep crimson petals. The atmosphere is serene and premium, reflecting an editorial aesthetic with soft focus on the background elements, emphasizing the fresh, recurring delivery of premium blooms in a sophisticated home environment." src="https://lh3.googleusercontent.com/aida/AP1WRLvF0PUwU4iDh4h4kMb8tW-wGguNst_jnWhVnWxA8t8j0SwYGlUHa46FxnhDJI7pKzetyIfqGVGV3K7zHJljREVz2VRSJ-jQlEnhjTK6nuPjmpP1r3reqwATbWNv0MzJgKVTPgtqicOzA3X8Xc5o40VcjRSB7KQgWnfCiaHNSF3eYAeXgMoOJKBAsCS-wssid4hAWvRm1qb0BZ5NKXJ4CJQynU7EVOl_qGxX8hNe_HawKJr7ubLQOUjdef4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-highest/80 via-surface-container-highest/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-2xl">
+<span class="text-primary font-label-md tracking-widest uppercase mb-base block">Luxe Subscriptions</span>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-md">The Floral Lifestyle</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg leading-relaxed">
+                        Elevate your environment with a continuous cycle of beauty. Our curated subscriptions bring the season's most exquisite blooms directly to your door, curated by master florists for a home that always feels in bloom.
+                    </p>
+<div class="flex gap-md">
+<button class="bg-primary text-on-primary px-xl py-4 font-bold text-body-md hover:opacity-90 transition-all rounded-DEFAULT">Start Your Journey</button>
+<button class="border border-outline px-xl py-4 font-bold text-body-md hover:bg-surface-variant transition-all rounded-DEFAULT text-on-surface">Explore Gifting</button>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="py-xl bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-base">How It Works</h2>
+<p class="text-on-surface-variant font-body-md">Fresh beauty, simplified into three easy steps.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="text-center group">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-md group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="local_florist">local_florist</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-sm">Pick Your Style</h3>
+<p class="text-on-surface-variant font-body-md">Choose from our Minimalist, Signature, or Collector styles to match your home's aesthetic and your personal taste.</p>
+</div>
+<div class="text-center group">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-md group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="calendar_month">calendar_month</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-sm">Choose Frequency</h3>
+<p class="text-on-surface-variant font-body-md">Decide how often you want fresh blooms. We offer flexible weekly, bi-weekly, or monthly delivery schedules.</p>
+</div>
+<div class="text-center group">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-md group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-sm">Enjoy Fresh Blooms</h3>
+<p class="text-on-surface-variant font-body-md">Expertly packed and hand-delivered to your door. Simply trim, place in a vase, and enjoy the transformation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Choose Your Plan Section -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-base">Choose Your Plan</h2>
+<p class="text-on-surface-variant font-body-md">Premium subscriptions tailored to your ritual of beauty.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md lg:gap-lg">
+<!-- The Minimalist -->
+<div class="subscription-card bg-surface p-xl flex flex-col items-center text-center transition-all duration-500 rounded-lg">
+<span class="text-primary font-label-md uppercase mb-base">Monthly Ritual</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">The Minimalist</h3>
+<div class="mb-lg">
+<span class="text-on-surface font-display-lg text-4xl">$65</span>
+<span class="text-on-surface-variant">/delivery</span>
+</div>
+<ul class="space-y-sm mb-xl flex-grow">
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Single Premium Arrangement
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Sustainable Packaging
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Basic Flower Care Guide
+                            </li>
+</ul>
+<button class="w-full border border-primary text-primary px-md py-4 font-bold hover:bg-primary-fixed transition-all rounded-DEFAULT">Select Monthly</button>
+</div>
+<!-- The Signature -->
+<div class="subscription-card bg-surface p-xl flex flex-col items-center text-center transition-all duration-500 rounded-lg border-2 border-primary relative">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-md py-xs font-label-md uppercase rounded-full">Most Popular</div>
+<span class="text-primary font-label-md uppercase mb-base">Bi-Weekly Bloom</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">The Signature</h3>
+<div class="mb-lg">
+<span class="text-on-surface font-display-lg text-4xl">$55</span>
+<span class="text-on-surface-variant">/delivery</span>
+</div>
+<ul class="space-y-sm mb-xl flex-grow">
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Seasonal Designer's Choice
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Priority Delivery Windows
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Complimentary Glass Vase
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                10% Off Shop Orders
+                            </li>
+</ul>
+<button class="w-full bg-primary text-on-primary px-md py-4 font-bold hover:opacity-90 transition-all rounded-DEFAULT">Select Bi-Weekly</button>
+</div>
+<!-- The Collector -->
+<div class="subscription-card bg-surface p-xl flex flex-col items-center text-center transition-all duration-500 rounded-lg">
+<span class="text-primary font-label-md uppercase mb-base">Weekly Curation</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">The Collector</h3>
+<div class="mb-lg">
+<span class="text-on-surface font-display-lg text-4xl">$45</span>
+<span class="text-on-surface-variant">/delivery</span>
+</div>
+<ul class="space-y-sm mb-xl flex-grow">
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Rare &amp; Exotic Bloom Selections
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Custom Hand-Blown Vases
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Dedicated Floral Concierge
+                            </li>
+<li class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-body-md" data-icon="check">check</span>
+                                Invitations to Workshops
+                            </li>
+</ul>
+<button class="w-full border border-primary text-primary px-md py-4 font-bold hover:bg-primary-fixed transition-all rounded-DEFAULT">Select Weekly</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="py-xl bg-surface-container-highest">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md">Still undecided?</h2>
+<p class="text-on-surface-variant font-body-lg mb-lg">Join our newsletter to receive floral arrangement tips and exclusive first looks at our seasonal curation collections.</p>
+<form class="flex flex-col md:flex-row gap-sm items-center justify-center">
+<input class="w-full md:w-96 h-[56px] px-md rounded-DEFAULT border-none focus:ring-2 focus:ring-primary bg-surface outline-none" placeholder="Your email address" required="" type="email"/>
+<button class="w-full md:w-auto h-[56px] bg-primary text-on-primary px-xl font-bold rounded-DEFAULT hover:opacity-90 transition-all" type="submit">Subscribe Now</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="relative bottom-0 w-full bg-surface-container-highest dark:bg-surface-container">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-lg max-w-container-max mx-auto px-gutter py-xl">
+<div class="col-span-2 md:col-span-1">
+<div class="font-display-lg text-display-lg text-primary mb-md">Luxe Bloom</div>
+<p class="text-on-surface-variant font-body-md">Elevating the everyday with premium floral experiences. From single bouquets to seasonal rituals.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-primary font-bold font-title-lg mb-xs">Shop</h4>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Flowers</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Plants</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Gifts</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Corporate Gifting</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-primary font-bold font-title-lg mb-xs">Care</h4>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Flower Care Guide</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Sustainability</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Shipping Info</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Returns &amp; Exchanges</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-primary font-bold font-title-lg mb-xs">Company</h4>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">About Us</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary underline transition-all" href="#">Contact Support</a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter py-md border-t border-outline-variant text-center md:text-left">
+<span class="text-on-surface-variant font-body-md opacity-70">© 2024 Luxe Bloom Floral Marketplace. All rights reserved.</span>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for the header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.style.backgroundColor = 'rgba(255, 248, 248, 0.95)';
+            } else {
+                header.classList.remove('shadow-md');
+                header.style.backgroundColor = 'rgba(255, 248, 248, 0.8)';
+            }
+        });
+
+        // Add subtle animation to subscription cards on entrance
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                    }, index * 150);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.subscription-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+    </script>
+</body></html>
